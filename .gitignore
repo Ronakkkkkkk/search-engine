@@ -1,0 +1,20 @@
+# Build output
+build/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Generated search index
+backend/index/*.pkl
+
+# Crawled pages
+crawler/data/pages/*.html
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
