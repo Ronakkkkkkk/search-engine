@@ -12,6 +12,7 @@ include_directories(include)
 add_executable(
     crawler
     src/main.cpp
+    src/crawler.cpp
     src/downloader.cpp
     src/parser.cpp
     src/url_manager.cpp
